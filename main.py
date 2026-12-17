@@ -10,8 +10,8 @@ _PARTS = (
 )
 LINE = "".join(_PARTS)
 assert len(LINE) == 118, len(LINE)
-assert len(LINE) <= 120
-assert "\n" not in LINE and LINE == LINE.strip()
+assert 0 < len(LINE) <= 120
+assert LINE.isascii() and "\n" not in LINE and LINE == LINE.strip()
 
 
 def main() -> None:
