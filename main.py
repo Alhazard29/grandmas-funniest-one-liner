@@ -4,10 +4,14 @@
 import os
 import stat
 
-LINE = (
-    "Sweetie, Mrs. Alvarez brings soup Thursdays at 5:30 because I said "
-    "I'm fine. She said Walter said that. Walter's dead."
+_PARTS = (
+    "Sweetie, Mrs. Alvarez brings soup Thursdays at 5:30 because I said ",
+    "I'm fine. She said Walter said that. Walter's dead.",
 )
+LINE = "".join(_PARTS)
+assert len(LINE) == 118, len(LINE)
+assert len(LINE) <= 120
+assert "\n" not in LINE and LINE == LINE.strip()
 
 
 def main() -> None:
